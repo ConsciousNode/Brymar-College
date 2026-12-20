@@ -77,8 +77,7 @@ npm run gui
 
 ## Export Formats
 
-All models trained by Brymar College have native omnimodality and Friston active inference.
-These custom file extensions differentiate them from standard text-to-text models:
+The format names come from v3, which aimed at omnimodality and Friston active inference. **v4 has neither yet** (see *Not (yet) in the RWKV-7 engine* above): `.rofl` is the merged model as standard safetensors, and the names are kept for compatibility and fun.
 
 | Format | Extension | Bits | Full Name |
 |---|---|---|---|
